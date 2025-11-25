@@ -1,0 +1,128 @@
+.suggestion-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.suggestion-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.card-header {
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.card-body p {
+  font-size: 15px;
+  color: #555;
+}
+
+.badge {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+.btn-primary {
+  border-radius: 10px;
+  font-weight: 600;
+}
+.badge-refusee {
+  background-color: #dc3545 !important;  /* rouge */
+  color: white !important;
+}
+/* Bouton Like : fond transparent par défaut, rouge au survol */
+.btn-like {
+  background-color: transparent;  /* fond transparent */
+  color: #b30202;                 /* texte vert (ou autre couleur) */
+  border: 2px solid #b30202;      /* bordure verte */
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-like:hover {
+  background-color: #770303;      /* fond rouge au survol */
+  color: white;                   /* texte blanc */
+  border-color: #770303;          /* bordure rouge */
+}
+
+
+/* Bouton Ajouter aux favoris : fond transparent par défaut, jaune au survol */
+.btn-fav {
+  background-color: transparent;  /* fond transparent */
+  color: #ffc107;                 /* texte jaune/or */
+  border: 2px solid #ffc107;      /* bordure jaune */
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-fav:hover {
+  background-color: #ffc107;      /* fond jaune au survol */
+  color: white;                   /* texte blanc */
+  border-color: #ffc107;          /* bordure jaune */
+}
+/* Conteneur des favoris : horizontal scroll et joli padding */
+.favorite-list-container {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 15px;
+  padding-bottom: 10px;
+  scroll-behavior: smooth; /* défilement fluide */
+}
+
+/* Masquer le scroll par défaut mais garder le scroll sur desktop */
+.favorite-list-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.favorite-list-container::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+.favorite-list-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Chaque item favori */
+.favorite-item {
+  flex: 0 0 auto; /* empêche le shrink */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  min-width: 180px;
+}
+
+/* Hover sur les favoris */
+.favorite-item:hover {
+  background-color: #e9ecef;
+  transform: translateY(-3px);
+}
+
+/* Icône étoile */
+.favorite-item i {
+  color: #ffc107;
+  font-size: 20px;
+}
+
+/* Texte du favori */
+.favorite-item div strong {
+  font-size: 14px;
+}
+
+.favorite-item div .text-muted {
+  font-size: 12px;
+}
