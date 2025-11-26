@@ -7,7 +7,8 @@ import { HomeComponent } from './home/home.component';
 import { FooterComponent } from './footer/footer.component';
 import { NavbarComponent } from './navbar/navbar.component';
 import { FormsModule } from '@angular/forms';
-import { ListSuggestionComponent } from './core/list-suggestion/list-suggestion.component';
+import { NotFoundComponent } from './not-found/not-found.component';
+import { SuggestionModule } from './suggestion/suggestion.module';
 
 @NgModule({
   declarations: [
@@ -16,12 +17,13 @@ import { ListSuggestionComponent } from './core/list-suggestion/list-suggestion.
     FooterComponent,
     NavbarComponent,
     NavbarComponent,
-    ListSuggestionComponent
+    NotFoundComponent
   ],
   imports: [
     FormsModule,
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    SuggestionModule
   ],
   providers: [],
   bootstrap: [AppComponent]

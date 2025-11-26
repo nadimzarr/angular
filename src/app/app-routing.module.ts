@@ -1,12 +1,18 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { HomeComponent } from './home/home.component';
-import { ListSuggestionComponent } from './core/list-suggestion/list-suggestion.component';
+import { NotFoundComponent } from './not-found/not-found.component';
 
 const routes: Routes = [
-{path:'home', component: HomeComponent},
-{path:'suggestion', component: ListSuggestionComponent}
+{path:'',redirectTo:'home',pathMatch: 'full'},
 
+{path:'home', component: HomeComponent},
+{path: 'suggestions',
+    loadChildren: () =>
+      import('./suggestion/suggestion.module')
+        .then(m => m.SuggestionModule)
+  },
+{path:'**', component: NotFoundComponent}
 
 
 ];
